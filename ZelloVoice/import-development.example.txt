@@ -1,0 +1,7 @@
+username:
+password:
+channelname:
+token:
+input:
+output:
+speakerout:false

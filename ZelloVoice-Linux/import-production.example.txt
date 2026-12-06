@@ -1,0 +1,9 @@
+username:
+password:
+channelname:
+auth_mode:production
+token_server_url:https://example.com/token.php
+token_server_api_key:
+input:
+output:
+speakerout:false

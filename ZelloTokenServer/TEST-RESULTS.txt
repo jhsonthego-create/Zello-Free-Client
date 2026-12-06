@@ -1,0 +1,12 @@
+test_dev (__main__.TestClient.test_dev) ... ok
+test_errors (__main__.TestClient.test_errors) ... ok
+test_fetch (__main__.TestClient.test_fetch) ... ok
+test_https (__main__.TestClient.test_https) ... ok
+test_platform_import_validation (__main__.TestClient.test_platform_import_validation) ... ok
+test_redirect (__main__.TestClient.test_redirect) ... ok
+test_server (__main__.TestServer.test_server) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.263s
+
+OK

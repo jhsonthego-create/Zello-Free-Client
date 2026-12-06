@@ -1,0 +1,5 @@
+av>=15,<18
+cryptography>=42,<47
+numpy>=1.26,<3
+sounddevice>=0.5,<0.6
+websockets>=15,<17

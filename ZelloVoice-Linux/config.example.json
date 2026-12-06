@@ -1,0 +1,8 @@
+{
+  "audio_input": null,
+  "audio_output": null,
+  "speaker_out": false,
+  "vox_dbfs": -46,
+  "preroll_ms": 240,
+  "hang_ms": 2000
+}
